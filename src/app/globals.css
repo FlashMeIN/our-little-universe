@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-cream-100 font-sans text-warm-gray-600;
+    background-image:
+      radial-gradient(circle at 12% 18%, rgba(248, 221, 229, 0.55), transparent 28%),
+      radial-gradient(circle at 88% 8%, rgba(233, 225, 245, 0.5), transparent 26%),
+      radial-gradient(circle at 70% 80%, rgba(255, 240, 220, 0.45), transparent 30%),
+      linear-gradient(180deg, #fff8ef 0%, #fff5f8 40%, #f7f4fc 100%);
+  }
+
+  .dark body {
+    @apply bg-warm-gray-900 text-blush-100;
+    background-image:
+      radial-gradient(circle at 20% 10%, rgba(159, 64, 86, 0.22), transparent 30%),
+      radial-gradient(circle at 80% 70%, rgba(233, 225, 245, 0.08), transparent 28%),
+      linear-gradient(180deg, #1a1418 0%, #2a2026 100%);
+  }
+
+  .dark .paper-grain::before {
+    opacity: 0.06;
+    mix-blend-mode: soft-light;
+  }
+
+  ::selection {
+    @apply bg-blush-200 text-burgundy;
+  }
+}
+
+@layer components {
+  .paper-grain {
+    position: relative;
+  }
+
+  .paper-grain::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    opacity: 0.035;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+  }
+
+  .polaroid {
+    @apply relative rounded-sm bg-cream-50 p-2 pb-8 shadow-[0_12px_40px_rgba(159,64,86,0.12)];
+    border: 1px solid rgba(255, 255, 255, 0.7);
+  }
+
+  .dark .polaroid {
+    @apply border-burgundy/30 bg-warm-gray-800 shadow-[0_12px_40px_rgba(0,0,0,0.45)];
+  }
+
+  .ink {
+    @apply text-burgundy dark:text-blush-100;
+  }
+
+  .ink-soft {
+    @apply text-warm-gray-500 dark:text-blush-100/80;
+  }
+
+  .ink-muted {
+    @apply text-burgundy/60 dark:text-blush-200/70;
+  }
+
+  .scrap-surface {
+    @apply border border-blush-200/70 bg-cream-50/95 dark:border-burgundy/35 dark:bg-warm-gray-800/95;
+  }
+
+  .tape {
+    position: absolute;
+    height: 18px;
+    width: 72px;
+    border-radius: 2px;
+    background: linear-gradient(180deg, rgba(233, 225, 245, 0.85), rgba(248, 221, 229, 0.75));
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    mix-blend-mode: multiply;
+  }
+
+  .section-wrap {
+    @apply relative mx-auto w-full max-w-6xl px-5 py-20 sm:px-8 sm:py-28;
+  }
+}
