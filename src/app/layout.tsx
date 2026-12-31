@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Caveat, Quicksand } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next"
 
 const caveat = Caveat({
   subsets: ["latin"],
@@ -36,6 +37,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={`${caveat.variable} ${quicksand.variable} antialiased`}>
         {children}
+        <Analytics />
       </body>
     </html>
   );
