@@ -92,7 +92,7 @@ export function HeroCollage() {
         >
           Happy New Year,
           <br />
-          Mi Amor! <span className="inline-block animate-heartbeat">❤️</span>
+          Pujan! <span className="inline-block animate-heartbeat">❤️</span>
         </motion.h1>
 
         <motion.p

@@ -7,7 +7,7 @@ export const LOADING_MESSAGES = [
   "Gathering sticky notes and kisses... 💋",
   `Making something cute for ${HER_NAME}... 🧸`,
   "Floating hearts loading... 💕",
-  "Almost ready, mi amor... 🥺",
+  "Almost ready, Mi Amor... 🥺",
 ];
 
 export const HERO_CAPTIONS = [

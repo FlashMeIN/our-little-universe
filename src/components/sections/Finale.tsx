@@ -18,7 +18,7 @@ export function Finale() {
       <FloatingAsset
         src="/assets/banner-happy-new-year-2027.png"
         alt="Banner"
-        style={{ top: "8%", right: "2%", width: "24%", rotate: 5, delay: 0.15, parallax: 30 }}
+        style={{ top: "8%", right: "2%", width: "24%", delay: 0.15, parallax: 30 }}
       />
       <FloatingAsset
         src="/assets/icon-coffee.png"
@@ -67,7 +67,7 @@ export function Finale() {
           viewport={{ once: true }}
           className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-warm-gray-500 dark:text-blush-100/85 sm:text-base"
         >
-          Happy New Year, mi amor. Here&apos;s to another year of us — soft,
+          Happy New Year, Babyyyy. Here&apos;s to another year of us — soft,
           silly, and a little bit troublesome in the best way. 🎆
         </motion.p>
 
@@ -123,7 +123,7 @@ export function Finale() {
             Forever your favourite notification 📱💕
           </p>
           <p className="text-xs tracking-wide text-burgundy/50 dark:text-blush-200/60">
-            Made with doodles & sticky notes — for {HER_NAME}, from {HIS_NAME}
+            for {HER_NAME}, from {HIS_NAME}
           </p>
         </motion.div>
 
